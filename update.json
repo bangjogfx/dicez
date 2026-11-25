@@ -1,7 +1,7 @@
 {
   "versionName": "13.6.4",
   "telegramUrl": "https://t.me/zmod_adapter",
-  "changelog": "Added Shizuku connection diagnostics\nFixed connection issues on restricted devices\nImproved device compatibility and stability"
+  "changelog": "Added Shizuku connection diagnostics\nFixed connection issues on restricted devices\nImproved device compatibility and stability",
   "showNotification": true,
   "notificationTitle": "NOTICE",
   "notificationMessage": "PLAY SAFE AVOID REPORT",
