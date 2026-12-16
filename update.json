@@ -1,5 +1,5 @@
 {
-  "versionName": "13.6.5",
+  "versionName": "13.6.6",
   "telegramUrl": "https://t.me/zmod_adapter",
   "changelog": "SERVER UPDATE - Added Shizuku connection diagnostics\nFixed connection issues on restricted devices\nImproved device compatibility and stability",
   "showNotification": true,
